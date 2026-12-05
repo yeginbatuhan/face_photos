@@ -1,0 +1,183 @@
+{
+  "chunk_size": 47185920,
+  "files": [
+    {
+      "path": "MaskCLIP_sd15_20241103_17_45_16.pth",
+      "size": 2909742032,
+      "sha256": "9a9d2fd37ca5e8dd182e043485c4b28e1d3a602bd8b7930d0405dead7f787a00",
+      "parts": [
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part000",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part001",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part002",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part003",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part004",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part005",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part006",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part007",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part008",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part009",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part010",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part011",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part012",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part013",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part014",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part015",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part016",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part017",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part018",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part019",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part020",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part021",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part022",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part023",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part024",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part025",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part026",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part027",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part028",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part029",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part030",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part031",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part032",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part033",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part034",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part035",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part036",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part037",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part038",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part039",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part040",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part041",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part042",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part043",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part044",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part045",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part046",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part047",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part048",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part049",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part050",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part051",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part052",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part053",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part054",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part055",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part056",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part057",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part058",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part059",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part060",
+        "MaskCLIP_sd15_20241103_17_45_16.pth.part061"
+      ]
+    },
+    {
+      "path": "epoch_15.pth",
+      "size": 798151136,
+      "sha256": "881567eae26008aae030e869c75d4d56b774d7e4e69d5b196496044b10357649",
+      "parts": [
+        "epoch_15.pth.part000",
+        "epoch_15.pth.part001",
+        "epoch_15.pth.part002",
+        "epoch_15.pth.part003",
+        "epoch_15.pth.part004",
+        "epoch_15.pth.part005",
+        "epoch_15.pth.part006",
+        "epoch_15.pth.part007",
+        "epoch_15.pth.part008",
+        "epoch_15.pth.part009",
+        "epoch_15.pth.part010",
+        "epoch_15.pth.part011",
+        "epoch_15.pth.part012",
+        "epoch_15.pth.part013",
+        "epoch_15.pth.part014",
+        "epoch_15.pth.part015",
+        "epoch_15.pth.part016"
+      ]
+    },
+    {
+      "path": "fre.pt",
+      "size": 9861,
+      "sha256": "d95b9c50837dbf7b660bbefa20cdaa5db5e59601a9d6544573c10e78e04906bb",
+      "parts": [
+        "fre.pt.part000"
+      ]
+    },
+    {
+      "path": "fsd_transforms.pt",
+      "size": 42177409,
+      "sha256": "1e87d792b413101e58d9de71551182a1fab8b879ca6f6ba9780b6adcb9a5a699",
+      "parts": [
+        "fsd_transforms.pt.part000"
+      ]
+    },
+    {
+      "path": "gmm.pt",
+      "size": 14786229,
+      "sha256": "0f9fa030a3d5816266d0329fd0fb614b65e322d4bda6d083613c713bfe9bc829",
+      "parts": [
+        "gmm.pt.part000"
+      ]
+    },
+    {
+      "path": "safire.pth",
+      "size": 420798714,
+      "sha256": "65bdf6880380162d57f77d71b3fd367c3f16aebca316f942a821da16e9225b12",
+      "parts": [
+        "safire.pth.part000",
+        "safire.pth.part001",
+        "safire.pth.part002",
+        "safire.pth.part003",
+        "safire.pth.part004",
+        "safire.pth.part005",
+        "safire.pth.part006",
+        "safire.pth.part007",
+        "safire.pth.part008"
+      ]
+    },
+    {
+      "path": "safire_encoder_pretrained.pth",
+      "size": 1076270506,
+      "sha256": "ae16793a5a8e9115ce45b1e8e59e095453416e678277f4ec9efc13f8e8a9f3de",
+      "parts": [
+        "safire_encoder_pretrained.pth.part000",
+        "safire_encoder_pretrained.pth.part001",
+        "safire_encoder_pretrained.pth.part002",
+        "safire_encoder_pretrained.pth.part003",
+        "safire_encoder_pretrained.pth.part004",
+        "safire_encoder_pretrained.pth.part005",
+        "safire_encoder_pretrained.pth.part006",
+        "safire_encoder_pretrained.pth.part007",
+        "safire_encoder_pretrained.pth.part008",
+        "safire_encoder_pretrained.pth.part009",
+        "safire_encoder_pretrained.pth.part010",
+        "safire_encoder_pretrained.pth.part011",
+        "safire_encoder_pretrained.pth.part012",
+        "safire_encoder_pretrained.pth.part013",
+        "safire_encoder_pretrained.pth.part014",
+        "safire_encoder_pretrained.pth.part015",
+        "safire_encoder_pretrained.pth.part016",
+        "safire_encoder_pretrained.pth.part017",
+        "safire_encoder_pretrained.pth.part018",
+        "safire_encoder_pretrained.pth.part019",
+        "safire_encoder_pretrained.pth.part020",
+        "safire_encoder_pretrained.pth.part021",
+        "safire_encoder_pretrained.pth.part022"
+      ]
+    },
+    {
+      "path": "sam_vit_b_01ec64.pth",
+      "size": 375042383,
+      "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+      "parts": [
+        "sam_vit_b_01ec64.pth.part000",
+        "sam_vit_b_01ec64.pth.part001",
+        "sam_vit_b_01ec64.pth.part002",
+        "sam_vit_b_01ec64.pth.part003",
+        "sam_vit_b_01ec64.pth.part004",
+        "sam_vit_b_01ec64.pth.part005",
+        "sam_vit_b_01ec64.pth.part006",
+        "sam_vit_b_01ec64.pth.part007"
+      ]
+    }
+  ]
+}

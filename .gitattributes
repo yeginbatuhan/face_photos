@@ -1,0 +1,2 @@
+parts/** binary
+*.py text eol=lf
